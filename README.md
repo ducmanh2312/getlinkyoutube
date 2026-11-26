@@ -29,3 +29,18 @@ npm start
 - `.openai/hosting.json`: định danh triển khai Sites; không chứa thông tin đăng nhập.
 
 Không cần API key. Bộ đọc dùng dữ liệu công khai của YouTube; thay đổi giao diện hoặc giới hạn truy cập từ YouTube có thể khiến truy vấn tạm thời thất bại. Không lấy video riêng tư hoặc video không được hiển thị công khai. Lịch sử chỉ thuộc trình duyệt hiện tại và sẽ mất nếu xóa dữ liệu trang web.
+
+## Triển khai Vercel
+
+Import repository `ducmanh2312/getlinkyoutube` vào Vercel, chọn nhánh `main` và Root Directory là gốc repository. `vercel.json` đã đặt framework Next.js, Build Command `npm run build:vercel`, Install Command `npm ci`, Output Directory `.next`.
+
+Nếu project đã được import trước đây, triển khai commit mới nhất trên `main`. Không dùng output `dist` của Cloudflare. Không cần API key hoặc biến môi trường cho chức năng hiện tại.
+
+Kiểm tra bản Vercel trên máy:
+
+```sh
+npm run build:vercel
+npm run start:vercel
+```
+
+Bản Vercel không yêu cầu đăng nhập ChatGPT từ ứng dụng. Vercel Deployment Protection, nếu bật trong project, được quản lý riêng trong Vercel. YouTube vẫn có thể giới hạn IP máy chủ; build thành công không bảo đảm mọi yêu cầu YouTube sẽ được chấp nhận.
