@@ -5,7 +5,7 @@ Webapp tiếng Việt để lấy URL video công khai từ kênh YouTube.
 ## Chức năng
 
 - Nhập URL kênh dạng `/@handle`, `/channel/ID`, `/c/name` hoặc `/user/name`.
-- Đọc các trang video, Shorts và livestream; tự phân trang và loại trùng.
+- Chỉ đọc tab Video; tự phân trang và loại trùng. Không quét tab Shorts hoặc livestream.
 - Lưu lịch sử kênh và kết quả bằng `localStorage` trên trình duyệt.
 - Lọc tiêu đề, sao chép URL, tải TXT (mỗi URL một dòng).
 - Nếu đọc dữ liệu lỗi, giữ kết quả đã lưu; không ghi danh sách chưa hoàn thành.
